@@ -22,7 +22,8 @@ My favourite night in astronomy
  13 November 2026
  distance time dark reason sky cloud 
  26November 2026
-
+27 November 2026
+28 November 2026 
  
  photometry 
  soler system 
