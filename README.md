@@ -24,6 +24,8 @@ My favourite night in astronomy
  26November 2026
 27 November 2026
 28 November 2026 
+29 November 2026
+30 November 2026 
  
  photometry 
  soler system 
